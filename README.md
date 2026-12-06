@@ -2,6 +2,10 @@
 
 A browser-based inverse filtering tool for voice pedagogy, made by Chadley Ballantyne, Stetson University. A companion to the Vowel Synth Lab.
 
+![Demo of the Inverse Filter Lab](demo.gif)
+
+*Demo: the built-in demo voice with fR1 and fR2 set wrong (ripples in the closed phase), then Freeze and Auto estimate flattening it. No sound in the GIF.*
+
 Sing into the microphone (or load an audio file, or use the built-in demo voice), freeze a few cycles, and remove the vocal tract's resonances one at a time to see the glottal flow underneath.
 
 - Five anti-resonance filters (fR1 to fR5), set by sliders or by dragging handles on the spectrum
