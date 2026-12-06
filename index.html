@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  Inverse Filter Lab
+  Copyright (C) 2026 Chadley Ballantyne (ChadleyBallantyne.com)
+  Licensed under the GNU General Public License v3, with an additional term
+  under section 7(b) requiring the visible author credit. See LICENSE and NOTICE.md.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -145,6 +151,12 @@ details .field { margin-top: 8px; }
 .fr-bw output { text-align: right; color: var(--muted); }
 .steps { margin: 0; padding-left: 20px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
 [hidden] { display: none !important; }
+
+/* author credit and terms */
+.byline { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.byline a, .sitefoot a { color: inherit; }
+.sitefoot { max-width: 1320px; margin: 8px auto 0; padding: 14px 16px 28px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.sitefoot p { margin: 0 0 4px; }
 </style>
 </head>
 <body>
@@ -152,6 +164,7 @@ details .field { margin-top: 8px; }
   <header>
     <h1>Inverse Filter Lab</h1>
     <p class="sub">Undo the vocal tract's resonances to see the glottal flow underneath. Tune each anti-resonance until the closed phase goes flat.</p>
+    <p class="byline">by Chadley Ballantyne · <a href="https://chadleyballantyne.com">ChadleyBallantyne.com</a></p>
   </header>
 
   <div class="main">
@@ -1220,5 +1233,11 @@ updateLabels();
 requestAnimationFrame(loop);
 
 </script>
+
+<footer class="sitefoot">
+  <p>© 2026 Chadley Ballantyne · <a href="https://chadleyballantyne.com">ChadleyBallantyne.com</a></p>
+  <p>Free and open source under the <a href="https://github.com/cbtyne-vox/inverse-filter/blob/main/LICENSE">GNU GPL v3</a>. You may share and adapt it, but any version you share must keep this credit and stay under the same license (<a href="https://github.com/cbtyne-vox/inverse-filter/blob/main/NOTICE.md">notice</a>). Built with Claude.</p>
+  <p>To cite: Ballantyne, C. (2026). <i>Inverse Filter Lab</i> [Web application]. https://cbtyne-vox.github.io/inverse-filter/</p>
+</footer>
 </body>
 </html>
